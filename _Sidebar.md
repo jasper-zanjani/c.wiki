@@ -1,3 +1,7 @@
 ## [C](Home.md)
 ## [C++](Home.md)
-- [Variables](C++-Variables)
+- [**Tasks**](C++/Tasks)
+- [Variables](C++/Variables)
+- [Pointers](C++/Pointers)
+- [Classes](C++/Classes)
+- [Arrays](C++/Arrays)
