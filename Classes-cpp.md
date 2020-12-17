@@ -1,3 +1,5 @@
+Classes in C++ are actually **templates**.
+
 Classes can contain **member variables** that are `public` or `private`, but it is best practice to make variables private.
 ```cpp
 class Box

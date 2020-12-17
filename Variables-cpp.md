@@ -15,6 +15,22 @@ int kiwis(13); // "functional notation"
 ```cpp
 int grapes {}; // 0
 ```
+
+Sequences, like this [array class](Arrays-cpp) can be efficiently zero-initialized; the braces can contain any number of values up to the declared size of the array (remaining values will be zero-initialized).
+```cpp
+#include <array>
+
+array<int, 5> myIntArray{};
+```
+[Multi-dimensional arrays](Arrays-cpp#multi-dimensional-arrays) can be initialized with nested initializers:
+```cpp
+int myNums[2][3] 
+{
+  {1, 2, 3},
+  {4, 5, 6}
+};
+```
+
 ### Literals
 Since **C++14**, you can separate digits in a long integer with a single quote to make it more readable.
 ```cpp
