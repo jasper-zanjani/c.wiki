@@ -17,8 +17,12 @@ The two most common sequence containers are [`array<T,N>`](Arrays-cpp#arraytn) a
 ### `forward_list<>`
 ### `list<>`
 ### `deque<>`
+- [DequeFun](DequeFun.cpp)
 ## Container adapters
 ### `stack<>`
+- [StackFun](StackFun.cpp)
+
+Stacks support `push` and `pop` methods.
 ### `queue<>`
 ### `priority_queue<>`
 ## Associate containers
