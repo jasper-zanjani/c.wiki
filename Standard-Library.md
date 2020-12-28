@@ -1,0 +1,1 @@
+The **Standard Template Library** ("Standard Library", abbreviated **STL**) contains containers like the **deque**, **stack**, etc
