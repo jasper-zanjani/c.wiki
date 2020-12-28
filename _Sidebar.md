@@ -9,3 +9,11 @@
 ---
 ### [Tasks](Tasks-cpp)
 - [TemplateFun](TemplateFun.cpp)
+- Containers
+  - [Arrays](Arrays-cpp)
+  - [`vector<T>`](Arrays-cpp#vector#vectort)
+
+---
+
+## Notes
+- [Complete C++ Developers Course](Complete-C++-Developers-Course)

@@ -1,0 +1,1 @@
+Recursion requires a **base case** and at least one **recursive case**. The **call stack** is a **stack** data structure that figures prominently in recursive computing.
