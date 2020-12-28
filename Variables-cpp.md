@@ -1,3 +1,6 @@
+### Data types
+`size_t` is a type alias defined in the Standard Library (in the `cstddef` header). It is an alias for an unsigned integer type.
+
 ### Initialization
 A **braced initializer** refers to placing the initial value of a variable in braces. 
 This is a novel style of initialization introduced in **C++11**. 
