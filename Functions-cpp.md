@@ -16,7 +16,7 @@ void printSomething()
   cout << "something..." << endl;
 }
 ```
-**Passing by reference** allows variables to be changed in-place and works by using the reference to the argument. **Passing by value** is the default **parameter passing scheme**, which works by actually copying the argument.
+<details><summary>**Passing by reference** allows variables to be changed in-place and works by using the reference to the argument. **Passing by value** is the default **parameter passing scheme**, which works by actually copying the argument.</summary>
 ```cpp
 int func(int a) {
   // Pass by value
@@ -25,3 +25,4 @@ int func(int &a) {
   // Pass by reference
 }
 ```
+</details>
