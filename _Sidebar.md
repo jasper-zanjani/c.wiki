@@ -1,11 +1,15 @@
 ## [C](Home.md)
 ## [C++](Home.md)
-- [Arrays](Arrays-cpp)
-  - [2DArrayFun](2DArrayFun.cpp)
-  - [ArrayData](ArrayData.cpp)
-  - [ArrayFunTest](ArrayFunTest.cpp)
-  - [MoreArrayFun](MoreArrayFun.cpp)
+
+<details><summary><a href="Arrays-cpp">Arrays</a></summary><li><a href="2DArrayFun.cpp">2DArrayFun</a></li>
+<li><a href="ArrayData.cpp">ArrayData</a></li>
+<li><a href="ArrayFunTest.cpp">ArrayFunTest</a></li>
+<li><a href="MoreArrayFun.cpp">MoreArrayFun</a></li>
+</ul>
+</details>
+
 - [Classes](Classes-cpp)
+  - [Box.h](Box.h)
 - [Control flow](Control-flow-cpp)
 - [Functions](Functions-cpp)
   - [FunctionFun](FunctionFun.cpp)
@@ -17,6 +21,7 @@
   - [PassingSchemes](PassingSchemes.cpp)
 - [Templates](Templates)
   - [TemplateFun](TemplateFun.cpp)
+  - [TemplateClass](TemplateClass.cpp)
 - [Variables](Variables-cpp)
 
 ### [Standard Library](Standard-Library)

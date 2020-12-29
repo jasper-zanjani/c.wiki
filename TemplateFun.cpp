@@ -2,7 +2,8 @@
 #include <string>
 using namespace std;
 
-template <class T> T getBigger(T a, T b);
+template <typename T> 
+T getBigger(T a, T b);
 
 int main() {
   string name1 = "John";
@@ -16,6 +17,7 @@ int main() {
   return 0;
 }
 
-template <class T> T getBigger(T a, T b) {
+template <typename T> 
+T getBigger(T a, T b) {
   return a>b ? a : b;
 }

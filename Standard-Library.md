@@ -1,1 +1,1 @@
-The **Standard Template Library** ("Standard Library", abbreviated **STL**) contains [containers](Containers) like the [**deque**](Containers#deque), [**stack**](Containers#stack), etc
+The **Standard Template Library** ("Standard Library", abbreviated **STL**) is a set of template classes that provide common [data structures](Containers) ([**`deque`**](Containers#deque), [**`stack`**](Containers#stack), etc) and programming algorithms.
