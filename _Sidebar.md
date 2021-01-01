@@ -1,7 +1,9 @@
 ## [C](Home.md)
 ## [C++](Home.md)
 
-<details><summary><a href="Arrays-cpp">Arrays</a></summary><li><a href="2DArrayFun.cpp">2DArrayFun</a></li>
+<details><summary><a href="Arrays-cpp">Arrays</a></summary>
+<ul>
+<li><a href="2DArrayFun.cpp">2DArrayFun</a></li>
 <li><a href="ArrayData.cpp">ArrayData</a></li>
 <li><a href="ArrayFunTest.cpp">ArrayFunTest</a></li>
 <li><a href="MoreArrayFun.cpp">MoreArrayFun</a></li>

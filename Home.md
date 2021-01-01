@@ -8,3 +8,5 @@ Topic                               | Header file
 
 ## Tasks
 - [**Jam of the Month**](JamoftheMonthProject.cpp): CLI application that calculates how much the user owes based on selected subscription tier and units purchased
+- [**TicTacToe**](TicTacToe.cpp)
+- [**RPGCharGen**](RPGCharGen.cpp)

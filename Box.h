@@ -1,6 +1,4 @@
 // Beginning C++ 17 p. 411
-#include <iostream>
-
 class Box
 {
 private:
