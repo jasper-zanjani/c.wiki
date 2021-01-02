@@ -3,10 +3,10 @@
 #include <string>
 
 enum StarshipClass {
-  Galaxy,
-  Constitution,
-  NX,
-  Intrepid
+  Galaxy = 1,
+  Constitution = 2,
+  NX = 3,
+  Intrepid = 4
 };
 
 class Starship
@@ -24,9 +24,20 @@ public:
   int getCrew()               { return _crew; }
   std::string getName()               { return _name; }
   std::string getRegistry()           { return _reg; }
-  StarshipClass getClass()           { return _starshipclass; }
+  std::string getClass();
 };
 
-
+std::string Starship::getClass() {
+  switch (_starshipclass)
+  {
+  case 2:
+    return "Constitution";
+    break;
+  
+  default:
+    return "Other";
+    break;
+  }
+}
 
 #endif // STARSHIP_H
