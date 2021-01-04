@@ -19,13 +19,13 @@ int kiwis(13); // "functional notation"
 int grapes {}; // 0
 ```
 
-Sequences, like this [array class](Arrays-cpp) can be efficiently zero-initialized; the braces can contain any number of values up to the declared size of the array (remaining values will be zero-initialized).
+Sequences, like this [array class](Arrays) can be efficiently zero-initialized; the braces can contain any number of values up to the declared size of the array (remaining values will be zero-initialized).
 ```cpp
 #include <array>
 
 array<int, 5> myIntArray{};
 ```
-[Multi-dimensional arrays](Arrays-cpp#multi-dimensional-arrays) can be initialized with nested initializers:
+[Multi-dimensional arrays](Arrays#multi-dimensional-arrays) can be initialized with nested initializers:
 ```cpp
 int myNums[2][3] 
 {

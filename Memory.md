@@ -1,0 +1,1 @@
+Memory leaks can be detected using **valgrind**.

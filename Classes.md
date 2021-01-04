@@ -1,14 +1,23 @@
 - [Member variables](#member-variables)
 - [Initialization](#initialization)
+  - [Member initializer list](#member-initializer-list)
+  - [Constructors](#constructors)
+  - [Default constructor](#default-constructor)
+  - [Destructor](#destructor)
 - [Access](#access)
+  - [`const` objects](#const-objects)
+  - [Access specifiers](#access-specifiers)
+  - [Friends](#friends)
 - [Inheritance](#inheritance)
 - [Polymorphism](#polymorphism)
-- [Enumerations](#enumerations)
+
+New data types in C++ are created as **classes**, which can be composites of **member variables** of other types and **member functions**, allowing complex and intuitive models to be created.
 
 The three primary principles of OOP are:
-- Encapsulation
-- Inheritance
-- Polymorphism
+- **Encapsulation**: member variables and functions are packaged together
+  - **Data hiding** preserves the integrity of an object
+- [**Inheritance**](#inheritance) allows one type to define another.
+- [**Polymorphism**](#polymorphism) (in C++ implemented by calling member functions using a pointer or reference) allow behavior of base classes to be exposed from objects of derived classes
 
 ### Member variables
 Classes can contain **member variables** that are `public` or `private` ("**access specifiers**"), but it is best practice to make variables private while implementing **accessor** functions (getters and setters):
@@ -41,6 +50,21 @@ This technique **must** have an expression in braces, even if they are empty.
 // Compiler error
 Box::Box(double lv, double wv, double hv) : length {lv}, width {wv}, height {hv} 
 ```
+Notably, this technique doesn't appear to work in derived class constructors.
+```cpp
+class Animal 
+{
+public:
+  std::string _name{};
+  Animal(std::string n) : _name {n} {}
+}
+
+class Dog : public Animal
+{
+public:
+  Dog(std::string n, std::string b) : Animal(n) {_breed = b;};
+}
+```
 
 #### Constructors
 A class **constructor** is called whenever a new instance of the class is defined. It always has the same name as the class itself and has no return data type because it returns no data.
@@ -72,9 +96,10 @@ Box::~Box() = default; // when defined outside the class
 ```
 
 Base class destructors should always be declared as [`virtual`](#polymorphism).
+
 ### Access
 #### `const` objects
-When variables of class types are instantiated with the `const` keyword, they are called **const objects**, and none of their member variables can be altered (member variables of const objects become immutable). The compiler will throw an error when attempting to invoke methods of const objects unless they are defined as **const member functions** by using the `const` keyword in the signature **after** the identifier:
+When variables of class types are instantiated with the `const` keyword, they are called **const objects**, and none of their member variables can be altered (member variables of const objects become immutable). The compiler will throw an error when attempting to invoke methods of const objects unless they are identified as **const member functions** by using the `const` keyword in the signature **after** the identifier ("attribute"?):
 ```cpp
 class Box {
   double volume () const { /* ... */ }
@@ -96,10 +121,7 @@ class Dog : public Animal
 - When the base class specifier is private, all inherited members become private.
 
 #### Friends
-A **friend** is a function to which a class grants access to its private internals. They are useful in situations where a single function needs access to the internals of different kinds of objects. ([ex.](FriendFunctions.cpp))
-
-These mark the methods as const member functions, allowing them to be called on a const object.
-
+A **friend** is a function to which a class grants access to its private internals. They may be useful in rare situations where a single function needs access to the internals of different kinds of objects.
 
 ### Inheritance
 When creating subclasses, you must remember:
@@ -116,10 +138,29 @@ public:
 class Dog : public Animal { /* ... */ } // 
 ```
 ### Polymorphism
-**Polymorphism** in C++ refers to the practice of invoking a base class's member function rather than the derived class. This is done by using **virtual functions** with the **`virtual`** keyword; **pure virtual** member functions are made equal to 0. 
+**Polymorphism** in C++ refers to the practice of invoking a base class's member function rather than the derived class. 
+
+Because the compiler performs **early binding** by default, a pointer typed to a base class but initialized to a derived class will invoke the base class's member function. **Late binding** can be used to force the pointer to use the derived class's member function even when the type of the pointer is the base class. This is done by using the **`virtual`** keyword on the base class's member function. 
+
+Classes with virtual functions are called **abstract classes** and may not be instantiated. Abstract classes that are made of **only** virtual functions are called **interfaces**.
 ```cpp
-class Base {
-  virtual doStuff() = 0;
+class Base 
+{
+public:
+  virtual void doStuff() { /* ... */ }
+}
+
+class Derived : public Base
+{
+public:
+  void doStuff() { /* ... */ }
+}
+
+int main() 
+{
+  Derived derived{};
+  Base* pointer = &derived; // a pointer to an abstract class **may** be used
+  pointer->doStuff();
 }
 ```
 Derived classes must then **override** this virtual function with the **`override`** keyword. 
@@ -127,10 +168,4 @@ Derived classes must then **override** this virtual function with the **`overrid
 class Derived : public Base {
   override doStuff() // ...
 }
-```
-Classes with virtual functions are called **abstract classes** and may not be instantiated. Abstract classes that are made of **only** virtual functions are called **interfaces**.
-### Enumerations
-Enumerations can be specified with **`enum`**.
-```cpp
-enum Choices {A, B, C, D }
 ```

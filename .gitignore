@@ -1,7 +1,7 @@
-**/**
-!**/**.cpp
-!**.cpp
+!**/**src/.cpp
+!**src/.cpp
 !**/**.h
 !**.h
 !**/**.md
 !.gitignore
+a.out

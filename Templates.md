@@ -14,4 +14,4 @@ template <typename T1, typename T2> bool larger (T1 a, T2 b) {
 ```
 
 ### See also
-- [TemplateFun](TemplateFun.cpp)
+- [TemplateFun](src/TemplateFun.cpp)
